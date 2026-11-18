@@ -1,0 +1,4 @@
+(sym_lib_table
+	(version 7)
+	(lib (name "DMP2200UDW") (type "Unknown SCH_FILE_T value: 12") (uri "${KICAD10_SYMBOL_DIR}/DMP2200UDW.kicad_sym") (options "") (descr ""))
+)
