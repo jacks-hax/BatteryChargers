@@ -2328,7 +2328,7 @@
 		)
 		(uuid "649ac9a6-9484-446e-b896-ebfd22c7e8ce")
 	)
-	(label "Vin+"
+	(label "VCC"
 		(at 50.8 139.7 0)
 		(effects
 			(font
@@ -2368,7 +2368,7 @@
 		)
 		(uuid "df6e3e6b-c68a-4ab3-a263-e50167d559af")
 	)
-	(label "Vin+"
+	(label "VCC"
 		(at 38.1 101.6 0)
 		(effects
 			(font
