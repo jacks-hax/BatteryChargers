@@ -5,10 +5,9 @@
     {
       "analysis": "TRAN",
       "commands": [
-        ".tran 10u 200m 0 10u uic",
+        ".tran 1u 200m 0 1u uic",
         ".kicad adjustpaths",
         ".save all",
-        ".probe alli",
         ".kicad esavenone"
       ],
       "dottedSecondary": true,
@@ -24,11 +23,6 @@
         {
           "color": "rgb(228, 26, 28)",
           "signal": "V(/5v)",
-          "trace_type": 257
-        },
-        {
-          "color": "rgb(55, 126, 184)",
-          "signal": "V(/B+)",
           "trace_type": 257
         },
         {
@@ -54,16 +48,6 @@
         {
           "color": "rgb(111, 78, 0)",
           "signal": "V(/Vrefmid)",
-          "trace_type": 257
-        },
-        {
-          "color": "rgb(255, 127, 0)",
-          "signal": "V(Net-_R18-Pad2_)",
-          "trace_type": 257
-        },
-        {
-          "color": "rgb(77, 175, 74)",
-          "signal": "V(Net-_U1-K_)",
           "trace_type": 257
         }
       ]
